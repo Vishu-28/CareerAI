@@ -1,0 +1,19 @@
+src/App.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/App.tsx(7,10): error TS1484: 'RecommendationResponse' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/CareerSuggestions.tsx(4,10): error TS1484: 'CareerSuggestion' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/CareerSuggestions.tsx(4,10): error TS6133: 'CareerSuggestion' is declared but its value is never read.
+src/components/CareerSuggestions.tsx(4,28): error TS1484: 'RecommendationResponse' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/InputForm.tsx(4,27): error TS1484: 'RecommendationResponse' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/RoadmapDisplay.tsx(3,40): error TS2724: '"lucide-react"' has no exported member named 'checkCircle'. Did you mean 'CheckCircle'?
+src/components/RoadmapDisplay.tsx(3,40): error TS6133: 'checkCircle' is declared but its value is never read.
+src/components/RoadmapDisplay.tsx(4,10): error TS1484: 'CareerRoadmap' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/RoadmapDisplay.tsx(4,10): error TS6133: 'CareerRoadmap' is declared but its value is never read.
+src/components/RoadmapDisplay.tsx(4,25): error TS1484: 'RecommendationResponse' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/services/generatorService.ts(119,5): error TS6133: 'skills' is declared but its value is never read.
+src/services/generatorService.ts(120,5): error TS6133: 'interests' is declared but its value is never read.
+src/services/generatorService.ts(121,5): error TS6133: 'education' is declared but its value is never read.
+src/services/generatorService.ts(122,5): error TS6133: 'experience' is declared but its value is never read.
+src/services/generatorService.ts(123,5): error TS6133: 'industry' is declared but its value is never read.
+src/services/generatorService.ts(124,5): error TS6133: 'duration' is declared but its value is never read.
+src/services/generatorService.ts(125,5): error TS6133: 'country' is declared but its value is never read.
+src/utils/exportUtils.ts(2,10): error TS1484: 'RecommendationResponse' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
